@@ -1,0 +1,24 @@
+hot_tags_config:
+  default: ""
+  type: list
+  list_type: compact
+  description: "配置热门标签，格式：图片URL|标签名称|标签slug"
+  example: |
+    https://example.com/image1.jpg|热门产品|hot-products
+    https://example.com/image2.jpg|创意分享|creative-ideas
+    https://example.com/image3.jpg|组装教程|assembly-guides
+
+carousel_fixed_position:
+  type: bool
+  default: true
+  description: "固定位置显示"
+
+carousel_height:
+  type: string
+  default: "80px"
+  description: "功能块高度"
+
+carousel_item_width:
+  type: string
+  default: "120px"
+  description: "每个标签项宽度"

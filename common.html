@@ -1,0 +1,27 @@
+<div class="hot-tags-carousel-wrapper">
+  <div class="hot-tags-carousel-container">
+    <div class="hot-tags-scroll-container">
+      {{#each hotTags as |tag|}}
+        <div class="hot-tag-item" data-tag="{{tag.slug}}">
+          <div class="tag-image-wrapper">
+            <img src="{{tag.image}}" alt="{{tag.name}}" class="tag-image" loading="lazy">
+            <div class="tag-overlay"></div>
+          </div>
+          <span class="tag-name">{{tag.name}}</span>
+        </div>
+      {{/each}}
+    </div>
+    
+    <!-- 滚动控制按钮 -->
+    <button class="scroll-btn scroll-prev" aria-label="向前滚动">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+      </svg>
+    </button>
+    <button class="scroll-btn scroll-next" aria-label="向后滚动">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+      </svg>
+    </button>
+  </div>
+</div>
